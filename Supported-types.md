@@ -4,7 +4,7 @@ FixNum | int
 BigNum | BigInteger
 Boolean | bool
 string | string or SpecialString
-object | object
+object | object T
 Hash | Dictionary\<T1, T2\>
 | Array | List\<T\> |
 Symbol | string
