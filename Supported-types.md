@@ -5,8 +5,8 @@ BigNum | BigInteger
 Boolean | bool
 string | string or SpecialString
 object | object
-Hash | Dictionary<T1, T2>
-Array | List<T>
+Hash | Dictionary\<T1, T2\>
+| Array | List\<T\> |
 Symbol | string
 float | double
 
