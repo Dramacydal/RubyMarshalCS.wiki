@@ -31,8 +31,8 @@ class Program
         Console.WriteLine(obj.A);
         Console.WriteLine(obj.B);
         Console.WriteLine(obj.C);
-        Console.WriteLine(obj._unknownFields["D"]);
-        Console.WriteLine(obj._unknownFields["E"]);
+        Console.WriteLine(obj._unknownFields["@d"]);
+        Console.WriteLine(obj._unknownFields["@e"]);
     }
 }
 ```
