@@ -1,3 +1,5 @@
+When C# object does not have candidate for instance variable, it will be stored to field/property with `RubyExtensionDataAttribute`
+
 Ruby object:
 ```Ruby
 class SomeObject
