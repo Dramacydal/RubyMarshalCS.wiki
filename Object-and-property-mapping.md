@@ -11,6 +11,16 @@ class Coord
     [RubyProperty("@long")]
     public double Long;
 }
+
+[RubyObject("City")]
+class City
+{
+    [RubyProperty("@name")]
+    public string Name;
+    
+    [RubyProperty("@coords")]
+    public Coord Coords;
+}
 ```
 ```Ruby
 class Coord
