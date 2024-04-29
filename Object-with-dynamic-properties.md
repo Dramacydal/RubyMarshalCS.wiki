@@ -1,3 +1,7 @@
+Often instance variables can hold different types of object, e.g. float or int
+
+They can be mapped to `DynamicProperty<int, double>` type
+
 C# object with dynamic properties:
 ```C#
 using RubyMarshalCS;
