@@ -1,3 +1,5 @@
+Object with user-defined marshalling must be marked by `RubyUserSerializerAttribute`
+
 C# dump:
 ```C#
 using RubyMarshalCS;
