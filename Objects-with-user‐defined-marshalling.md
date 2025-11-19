@@ -20,7 +20,7 @@ public class Color
     public double Alpha;
 }
 
-class ColorSerializer : AbstractRubyUserSerializer<Color>
+class ColorSerializer : IRubyUserSerializer<Color>
 {
     public override void Read(Color obj, BinaryReader reader)
     {
