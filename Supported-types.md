@@ -3,7 +3,7 @@
 FixNum | int
 BigNum | BigInteger
 Boolean | bool
-string | string or SpecialString
+string | string or BinaryString
 object | object T
 Hash | Dictionary\<T1, T2\>
 | Array | List\<T\> |
