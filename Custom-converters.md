@@ -46,8 +46,8 @@ class Program
             to = new()
             {
                 Stamp = (int)(BigInteger)from[0],
-                Name = (SpecialString)from[1],
-                Code = Encoding.UTF8.GetString(RubyDeflate.Inflate(((SpecialString)from[2]).Bytes)),
+                Name = (BinaryString)from[1],
+                Code = Encoding.UTF8.GetString(RubyDeflate.Inflate(((BinaryString)from[2]).Bytes)),
             };
         }
         
@@ -58,7 +58,7 @@ class Program
             {
                 new BigInteger(from.Stamp),
                 from.Name,
-                new SpecialString(RubyDeflate.Deflate(Encoding.UTF8.GetBytes(from.Code)), Encoding.UTF8)
+                new BinaryString(RubyDeflate.Deflate(Encoding.UTF8.GetBytes(from.Code)), Encoding.UTF8)
             });
         }
     }
