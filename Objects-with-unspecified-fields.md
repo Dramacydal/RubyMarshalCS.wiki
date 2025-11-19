@@ -12,6 +12,12 @@ using RubyMarshalCS;
 using RubyMarshalCS.Serialization;
 using RubyMarshalCS.Serialization.Attributes;
 
+public abstract class RubySerializationEntity
+{
+    [RubyExtensionData]
+    public Dictionary<string, object?> _unknownFields = new();
+}
+
 [RubyObject("SomeObject")]
 public class SomeObject : RubySerializationEntity
 {
